@@ -1,0 +1,83 @@
+.apply-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f5f7fb;
+    padding:30px;
+}
+
+.apply-card{
+    width:500px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.apply-card h1{
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:30px;
+}
+
+.input-group{
+    position:relative;
+    margin-bottom:20px;
+}
+
+.icon{
+    position:absolute;
+    left:15px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#2563eb;
+}
+
+.input-group input,
+.input-group select{
+    width:100%;
+    padding:14px 45px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+}
+
+textarea{
+    width:100%;
+    height:120px;
+    padding:15px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    resize:none;
+    margin-bottom:20px;
+    font-size:15px;
+}
+
+.apply-card button{
+    width:100%;
+    padding:14px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:17px;
+    cursor:pointer;
+}
+
+.apply-card button:hover{
+    background:#1d4ed8;
+}
+
+.apply-card button:disabled{
+    background:gray;
+}
+
+@media(max-width:600px){
+
+.apply-card{
+    width:95%;
+}
+
+}
